@@ -14,7 +14,7 @@ Website: [tagsmith.app](https://tagsmith.app/) · [FAQ](https://tagsmith.app/faq
 
 ## Features
 
-- **View all metadata at a glance** – See filesystem, EXIF, XMP, and QuickTime dates side-by-side with an integrated preview pane
+- **View all dates at a glance** – See filesystem, EXIF, XMP, and QuickTime dates side-by-side with an integrated preview pane
 - **Edit timestamps** – Batch-edit EXIF, XMP, QuickTime, and filesystem timestamps; double-click any date cell to edit inline
 - **Time Shift** – Fix an incorrect camera clock by shifting all selected timestamps by hours, minutes, or seconds
 - **GPS tagging** – Add, edit, or erase GPS coordinates with an offline city database (68,000 cities, no internet required)
